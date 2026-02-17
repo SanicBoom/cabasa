@@ -1,0 +1,14 @@
+{
+  "name": "cabasa",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "1_hit_rr1": "Cabasa1_Hit_rr1_Mid.wav",
+    "1_hit_rr2": "Cabasa1_Hit_rr2_Mid.wav",
+    "1_rub_v1_rr1": "Cabasa1_Rub_v1_rr1_Mid.wav",
+    "1_rub_v1_rr2": "Cabasa1_Rub_v1_rr2_Mid.wav",
+    "1_rub_v2_rr1": "Cabasa1_Rub_v2_rr1_Mid.wav",
+    "1_rub_v2_rr2": "Cabasa1_Rub_v2_rr2_Mid.wav"
+  }
+}
